@@ -147,9 +147,9 @@ export function HeroHardwareShowcase() {
             key={activeService.id}
             className="absolute inset-x-3.5 bottom-3.5 sm:inset-x-4 sm:bottom-4 z-30 smt-slide-in"
           >
-            <h2 className="text-lg sm:text-xl font-bold leading-tight tracking-[-0.02em] text-white">
+            <p className="text-lg sm:text-xl font-bold leading-tight tracking-[-0.02em] text-white">
               {activeService.title}
-            </h2>
+            </p>
             <p className="mt-0.5 text-xs sm:text-sm text-[#DDE3EC] line-clamp-2">
               {activeService.tagline}
             </p>

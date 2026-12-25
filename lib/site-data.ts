@@ -10,6 +10,8 @@ export const COMPANY_INFO = {
   lastModifiedIso: "2026-12-25",
   description:
     "Established on 18th March 2021 in Colombo 2, Smart Metro Tech provides intelligent bus ticketing systems, timekeeping terminals, car parking ticketing systems, and versatile ticketing machines designed for any occasion.",
+  seoDescription:
+    "Smart Metro Tech Colombo delivers bus ticketing, timekeeping terminals, carpark systems & versatile ticketing machines in Sri Lanka. Contact +94 71 329 0286.",
   vision:
     "To become a leading provider of innovative ticketing, timekeeping and automated management solutions, transforming the way businesses and public institutions operate through reliable, intelligent and efficient technology.",
   mission:
@@ -49,7 +51,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "Vision & Mission", href: "#vision-mission" },
   { label: "Key to Success", href: "#key-to-success" },
   { label: "Clients", href: "#clients" },
-  { label: "Contact", href: "#contact" },
+  { label: "FAQ", href: "#faq" },
 ];
 
 export type ServiceId =
@@ -258,3 +260,47 @@ export const INQUIRY_OPTIONS = [
 ] as const;
 
 export type InquiryOption = (typeof INQUIRY_OPTIONS)[number];
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export const FAQS: FaqItem[] = [
+  {
+    question:
+      "What ticketing and terminal solutions does Smart Metro Tech provide?",
+    answer:
+      "Smart Metro Tech provides four core solutions in Sri Lanka: bus ticketing machines, timekeeping terminals, car parking ticketing systems, and versatile ticketing machines designed for any occasion.",
+  },
+  {
+    question:
+      "When was Smart Metro Tech established and where is the office located?",
+    answer:
+      "Smart Metro Tech was established on 18th March 2021. Our office is located at No 40/2/10, Malay Street, Colombo 2, Sri Lanka.",
+  },
+  {
+    question:
+      "Which public institutions and organizations use Smart Metro Tech?",
+    answer:
+      "Smart Metro Tech’s valued clients include the Employees’ Trust Fund (ETF) and Rathnapura Municipal Council, along with businesses and organizations seeking dependable ticketing and timekeeping solutions.",
+  },
+  {
+    question:
+      "Can Smart Metro Tech provide a ticketing machine for events or custom occasions?",
+    answer:
+      "Yes. Smart Metro Tech supplies versatile ticketing machines designed for any occasion, adaptable for exhibitions, festivals, municipal counters, gated venues, and other structured ticketing requirements.",
+  },
+  {
+    question:
+      "What sets Smart Metro Tech apart from other ticketing and terminal providers?",
+    answer:
+      "Smart Metro Tech is guided by seven core principles: Innovation, Reliability, Customer Satisfaction, Quality and Excellence, Affordability, Continuous Improvement, and Trust and Integrity—backed by dedicated customer support.",
+  },
+  {
+    question:
+      "How can organizations request a quote or reach Smart Metro Tech customer support?",
+    answer:
+      "Call +94 71 329 0286, email info@smartmetrotech.lk for quotations and general inquiries, email support@smartmetrotech.lk for customer support, or visit No 40/2/10, Malay Street, Colombo 2.",
+  },
+];

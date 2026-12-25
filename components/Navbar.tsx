@@ -130,23 +130,33 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2.5 border-t border-[#E2E6ED] pt-4">
+        <div className="mt-4 flex flex-col gap-2.5 border-t border-[#E2E6ED] pt-4">
           <a
-            href={COMPANY_INFO.contact.phoneHref}
+            href="#contact"
             onClick={() => setMenuOpen(false)}
-            className="flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-[#E2E6ED] bg-[#FAFAFB] px-4 text-sm font-semibold text-[#11141B] hover:bg-[#F2F4F7]"
+            className="flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#11141B] px-4 text-sm font-semibold text-white transition-colors hover:bg-[#2563EB]"
           >
-            <Phone className="h-4 w-4 text-[#2563EB]" aria-hidden="true" />
-            {COMPANY_INFO.contact.phoneDisplay}
+            Contact Us
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
-          <a
-            href={COMPANY_INFO.contact.infoEmailHref}
-            onClick={() => setMenuOpen(false)}
-            className="flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#11141B] px-4 text-sm font-semibold text-white hover:bg-[#2563EB]"
-          >
-            <Mail className="h-4 w-4" aria-hidden="true" />
-            Email Us
-          </a>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <a
+              href={COMPANY_INFO.contact.phoneHref}
+              onClick={() => setMenuOpen(false)}
+              className="flex min-h-[46px] items-center justify-center gap-2 rounded-xl border border-[#E2E6ED] bg-[#FAFAFB] px-4 text-sm font-semibold text-[#11141B] hover:bg-[#F2F4F7]"
+            >
+              <Phone className="h-4 w-4 text-[#2563EB]" aria-hidden="true" />
+              {COMPANY_INFO.contact.phoneDisplay}
+            </a>
+            <a
+              href={COMPANY_INFO.contact.infoEmailHref}
+              onClick={() => setMenuOpen(false)}
+              className="flex min-h-[46px] items-center justify-center gap-2 rounded-xl border border-[#E2E6ED] bg-white px-4 text-sm font-semibold text-[#11141B] hover:bg-[#F2F4F7]"
+            >
+              <Mail className="h-4 w-4 text-[#2563EB]" aria-hidden="true" />
+              Email Us
+            </a>
+          </div>
         </div>
       </div>
     </header>

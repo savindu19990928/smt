@@ -23,9 +23,9 @@ export function Footer() {
 
           {/* Quick links */}
           <div className="lg:col-span-2">
-            <h2 className="text-xs font-bold uppercase tracking-[0.14em] text-[#60A5FA]">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#60A5FA]">
               Company
-            </h2>
+            </p>
             <ul className="mt-4 space-y-2.5 text-sm">
               {NAV_ITEMS.map((item) => (
                 <li key={item.href}>
@@ -42,9 +42,9 @@ export function Footer() {
 
           {/* Services */}
           <div className="lg:col-span-3">
-            <h2 className="text-xs font-bold uppercase tracking-[0.14em] text-[#60A5FA]">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#60A5FA]">
               Solutions
-            </h2>
+            </p>
             <ul className="mt-4 space-y-2.5 text-sm">
               {SERVICES.map((service) => (
                 <li key={service.id}>
@@ -61,9 +61,9 @@ export function Footer() {
 
           {/* Contact */}
           <div className="lg:col-span-3">
-            <h2 className="text-xs font-bold uppercase tracking-[0.14em] text-[#60A5FA]">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#60A5FA]">
               Contact
-            </h2>
+            </p>
             <ul className="mt-4 space-y-3 text-sm text-[#B4BECB]">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#60A5FA]" aria-hidden="true" />
