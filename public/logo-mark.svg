@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Smart Metro Tech logo mark">
+  <defs>
+    <linearGradient id="smt-badge-grad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11141B" />
+      <stop offset="100%" stop-color="#1F2736" />
+    </linearGradient>
+    <linearGradient id="smt-wave-accent" x1="16" y1="39" x2="48" y2="21" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#smt-badge-grad)" />
+  <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+  <path
+    d="M17 22C17 19.7909 18.7909 18 21 18H43C45.2091 18 47 19.7909 47 22V28.2C44.9013 28.2 43.2 29.9013 43.2 32C43.2 34.0987 44.9013 35.8 47 35.8V42C47 44.2091 45.2091 46 43 46H21C18.7909 46 17 44.2091 17 42V35.8C19.0987 35.8 20.8 34.0987 20.8 32C20.8 29.9013 19.0987 28.2 17 28.2V22Z"
+    fill="#FFFFFF"
+    fill-opacity="0.08"
+    stroke="#FFFFFF"
+    stroke-opacity="0.22"
+    stroke-width="1.2"
+  />
+  <path
+    d="M20.5 39.5V27.5C20.5 26.2 22 25.5 23 26.3L32 34L41 26.3C42 25.5 43.5 26.2 43.5 27.5V39.5"
+    stroke="#FFFFFF"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M26 24.5C28.8 22.1 35.2 22.1 38 24.5"
+    stroke="url(#smt-wave-accent)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+</svg>

@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" role="img" aria-label="Wall-mounted smart timekeeping attendance terminal">
+  <defs>
+    <!-- Crisp cool titanium-white architectural wall -->
+    <linearGradient id="wall-bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F9FC" />
+      <stop offset="52%" stop-color="#EEF1F6" />
+      <stop offset="100%" stop-color="#E2E7EF" />
+    </linearGradient>
+    <radialGradient id="skylight-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 120) rotate(28) scale(980 620)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#F5F7FA" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#E4E9F0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lobby-floor-tint" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1280 820) scale(640 360)">
+      <stop offset="0%" stop-color="#CBD3DF" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#E4E9F0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="device-wall-bounce" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(815 470) scale(360 360)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.14" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Realistic titanium & obsidian brushed depth -->
+    <linearGradient id="side-bevel" x1="595" y1="150" x2="655" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D7DCE4" />
+      <stop offset="45%" stop-color="#BCC4D0" />
+      <stop offset="100%" stop-color="#9CA6B5" />
+    </linearGradient>
+    <linearGradient id="pearl-shell" x1="628" y1="128" x2="1005" y2="778" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="42%" stop-color="#F7F8FA" />
+      <stop offset="85%" stop-color="#E5E9F0" />
+      <stop offset="100%" stop-color="#D8DEE8" />
+    </linearGradient>
+    <linearGradient id="obsidian-frame" x1="654" y1="154" x2="980" y2="748" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#232B3A" />
+      <stop offset="35%" stop-color="#141923" />
+      <stop offset="78%" stop-color="#0E1118" />
+      <stop offset="100%" stop-color="#1C2331" />
+    </linearGradient>
+    <linearGradient id="obsidian-edge-sheen" x1="654" y1="154" x2="980" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.45" />
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.24" />
+    </linearGradient>
+    <linearGradient id="glass-screen" x1="678" y1="210" x2="958" y2="572" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171E2C" />
+      <stop offset="48%" stop-color="#0F131C" />
+      <stop offset="100%" stop-color="#131B2B" />
+    </linearGradient>
+    <linearGradient id="glass-sheen" x1="670" y1="205" x2="925" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="38%" stop-color="#DBEAFE" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ring-grad" x1="744" y1="312" x2="892" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="card-pad-grad" x1="678" y1="596" x2="958" y2="718" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181F2D" />
+      <stop offset="100%" stop-color="#10141D" />
+    </linearGradient>
+    <linearGradient id="edge-glow-bar" x1="744" y1="734" x2="892" y2="734" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="ring-halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(818 386) scale(130)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.3" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lens-glass" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(815 180) scale(11)">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.72" />
+      <stop offset="42%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#05070C" />
+    </radialGradient>
+
+    <!-- Soft realistic shadow filters -->
+    <filter id="shadow-far" x="500" y="90" width="660" height="790" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="38" />
+    </filter>
+    <filter id="shadow-close" x="560" y="110" width="520" height="710" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+    <filter id="glow-ring" x="680" y="250" width="276" height="276" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9" />
+    </filter>
+    <filter id="glow-soft" x="690" y="590" width="256" height="150" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+
+    <clipPath id="screen-clip">
+      <rect x="682" y="218" width="272" height="352" rx="22" />
+    </clipPath>
+  </defs>
+
+  <!-- Crisp architectural titanium-white wall -->
+  <rect width="1600" height="900" fill="url(#wall-bg)" />
+  <rect width="1600" height="900" fill="url(#skylight-glow)" />
+  <rect width="1600" height="900" fill="url(#lobby-floor-tint)" />
+
+  <!-- Subtle architectural wall panel seams -->
+  <line x1="360" y1="0" x2="360" y2="900" stroke="#D1D8E2" stroke-width="1.5" stroke-opacity="0.7" />
+  <line x1="1240" y1="0" x2="1240" y2="900" stroke="#D1D8E2" stroke-width="1.5" stroke-opacity="0.7" />
+  <line x1="0" y1="785" x2="1600" y2="785" stroke="#C7D0DC" stroke-width="2" stroke-opacity="0.6" />
+
+  <!-- Soft architectural depth planes -->
+  <rect x="1310" y="130" width="290" height="655" fill="#E3E8F0" fill-opacity="0.55" />
+  <rect x="0" y="120" width="180" height="665" fill="#F9FAFC" fill-opacity="0.65" />
+
+  <!-- Subtle electric-blue reflection bouncing onto wall -->
+  <ellipse cx="815" cy="470" rx="340" ry="340" fill="url(#device-wall-bounce)" />
+
+  <!-- Realistic multi-layer wall shadows -->
+  <rect x="632" y="182" width="388" height="624" rx="48" fill="#11141B" fill-opacity="0.16" filter="url(#shadow-far)" />
+  <rect x="626" y="160" width="382" height="618" rx="42" fill="#11141B" fill-opacity="0.19" filter="url(#shadow-close)" />
+
+  <!-- Slight 3D extruded left side chassis -->
+  <rect x="610" y="138" width="374" height="626" rx="44" fill="url(#side-bevel)" />
+
+  <!-- Front matte titanium-white outer housing -->
+  <rect x="628" y="130" width="380" height="634" rx="44" fill="url(#pearl-shell)" stroke="#FFFFFF" stroke-width="2" />
+
+  <!-- Brushed obsidian-graphite inner chamfered bezel -->
+  <rect x="654" y="156" width="328" height="582" rx="32" fill="url(#obsidian-frame)" stroke="url(#obsidian-edge-sheen)" stroke-width="1.5" />
+
+  <!-- Top subtle optical lens bezel -->
+  <circle cx="818" cy="187" r="14" fill="#090C12" stroke="#2D3748" stroke-width="1.4" />
+  <circle cx="818" cy="187" r="8.5" fill="url(#lens-glass)" />
+  <circle cx="814.5" cy="183.5" r="2.2" fill="#FFFFFF" fill-opacity="0.72" />
+  <circle cx="848" cy="187" r="2.6" fill="#38BDF8" fill-opacity="0.88" />
+  <circle cx="788" cy="187" r="2.2" fill="#60A5FA" fill-opacity="0.4" />
+
+  <!-- Recessed glossy obsidian glass display -->
+  <rect x="682" y="218" width="272" height="352" rx="20" fill="url(#glass-screen)" stroke="#293345" stroke-width="1.2" />
+
+  <g clip-path="url(#screen-clip)">
+    <!-- Soft geometric waves behind verification ring -->
+    <path d="M660 478 C735 432, 835 516, 976 446 L976 588 L660 588 Z" fill="#2563EB" fill-opacity="0.18" />
+    <path d="M660 502 C755 462, 860 536, 976 476 L976 588 L660 588 Z" fill="#38BDF8" fill-opacity="0.12" />
+
+    <!-- Glowing halo & concentric verification ring -->
+    <circle cx="818" cy="386" r="126" fill="url(#ring-halo)" />
+    <circle cx="818" cy="386" r="84" stroke="#60A5FA" stroke-opacity="0.2" stroke-width="1.8" />
+    <circle cx="818" cy="386" r="68" stroke="url(#ring-grad)" stroke-width="7" stroke-opacity="0.42" filter="url(#glow-ring)" />
+    <circle cx="818" cy="386" r="68" stroke="#222C3D" stroke-width="6.5" />
+    <path d="M818 318 A68 68 0 1 1 756 414" stroke="url(#ring-grad)" stroke-width="6.8" stroke-linecap="round" />
+
+    <!-- Minimal crisp checkmark inside ring -->
+    <path d="M792 387 L810 405 L846 368" stroke="#F8FAFC" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Subtle minimal status bar -->
+    <rect x="782" y="514" width="72" height="7" rx="3.5" fill="#60A5FA" fill-opacity="0.82" />
+
+    <!-- Realistic diagonal glass reflection sheen -->
+    <path d="M672 212 L882 212 L750 580 L672 580 Z" fill="url(#glass-sheen)" />
+  </g>
+
+  <!-- Subtle hairline divider above contactless reader zone -->
+  <line x1="704" y1="588" x2="932" y2="588" stroke="#2D3748" stroke-width="1" stroke-opacity="0.65" />
+
+  <!-- Bottom contactless smart-card reader pad -->
+  <rect x="682" y="606" width="272" height="106" rx="20" fill="url(#card-pad-grad)" stroke="#2A3446" stroke-width="1.2" />
+
+  <!-- Backlit electric-blue contactless tap arcs -->
+  <g filter="url(#glow-soft)" opacity="0.5">
+    <path d="M800 668 C806 662, 806 656, 800 650" stroke="#60A5FA" stroke-width="4" stroke-linecap="round" />
+    <path d="M812 674 C822 664, 822 654, 812 644" stroke="#2563EB" stroke-width="4" stroke-linecap="round" />
+    <path d="M824 680 C838 666, 838 652, 824 638" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <g>
+    <circle cx="793" cy="659" r="3.6" fill="#93C5FD" />
+    <path d="M803 668 C809 662, 809 656, 803 650" stroke="#93C5FD" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M814 674 C824 664, 824 654, 814 644" stroke="#60A5FA" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M825 680 C839 666, 839 652, 825 638" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" />
+  </g>
+
+  <!-- Subtle surgical blue accent bar along lower bezel -->
+  <rect x="736" y="728" width="164" height="4" rx="2" fill="url(#edge-glow-bar)" />
+
+  <!-- Crisp top specular highlight -->
+  <path d="M676 132 H960" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-opacity="0.95" />
+</svg>

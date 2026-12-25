@@ -1,26 +1,295 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: var(--font-plus-jakarta), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --color-smt-canvas: #FAFAFB;
+  --color-smt-surface: #FFFFFF;
+  --color-smt-mist: #F2F4F7;
+  --color-smt-border: #E2E6ED;
+  --color-smt-obsidian: #11141B;
+  --color-smt-graphite: #171B24;
+  --color-smt-electric: #2563EB;
+  --color-smt-electric-hover: #1D4ED8;
+  --color-smt-electric-light: #60A5FA;
+  --color-smt-ink: #11141B;
+  --color-smt-ink-secondary: #4B5565;
+  --color-smt-ink-muted: #5E697A;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-padding-top: 84px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FAFAFB;
+  color: #11141B;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+/* Crisp accessible keyboard focus ring */
+:focus-visible {
+  outline: 2px solid #2563EB;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Calm executive slogan gradient with slow subtle glint */
+.smt-slogan-gradient {
+  background-image: linear-gradient(
+    105deg,
+    #11141B 0%,
+    #1E3A8A 38%,
+    #2563EB 60%,
+    #11141B 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: smt-slogan-glint 14s ease-in-out infinite;
+}
+
+/* Subtle architectural grid masked cleanly at edges */
+.smt-hero-grid {
+  background-image: linear-gradient(to right, rgba(17, 20, 27, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 20, 27, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 38%, #000 35%, transparent 100%);
+  mask-image: radial-gradient(ellipse 75% 70% at 50% 38%, #000 35%, transparent 100%);
+}
+
+/* GPU-composited professional keyframes */
+@keyframes smt-hero-fade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes smt-line-draw {
+  from {
+    transform: scaleX(0);
+    opacity: 0.4;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes smt-hero-beam {
+  0% {
+    stroke-dashoffset: 360;
+    opacity: 0;
+  }
+  16% {
+    opacity: 0.8;
+  }
+  78% {
+    opacity: 0.65;
+  }
+  100% {
+    stroke-dashoffset: -120;
+    opacity: 0;
+  }
+}
+
+@keyframes smt-ambient-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes smt-slogan-glint {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes smt-slide-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 5px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes smt-ken-burns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.035);
+  }
+}
+
+@keyframes smt-slide-gleam {
+  0% {
+    transform: translate3d(-140%, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.42;
+  }
+  100% {
+    transform: translate3d(280%, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+@keyframes smt-segment-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes smt-dot-breathe {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.smt-hero-enter-1 {
+  animation: smt-hero-fade 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.smt-hero-enter-2 {
+  animation: smt-hero-fade 480ms cubic-bezier(0.22, 1, 0.36, 1) 70ms both;
+}
+.smt-hero-enter-3 {
+  animation: smt-hero-fade 500ms cubic-bezier(0.22, 1, 0.36, 1) 140ms both;
+}
+.smt-hero-enter-4 {
+  animation: smt-hero-fade 520ms cubic-bezier(0.22, 1, 0.36, 1) 210ms both;
+}
+
+.smt-line-draw {
+  transform-origin: left center;
+  animation: smt-line-draw 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.smt-hero-beam-a {
+  stroke-dasharray: 64 296;
+  animation: smt-hero-beam 9.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.smt-hero-beam-b {
+  stroke-dasharray: 56 304;
+  animation: smt-hero-beam 13s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation-delay: 3s;
+}
+
+.smt-ambient-breathe {
+  animation: smt-ambient-breathe 12s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.smt-slide-in {
+  animation: smt-slide-in 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.smt-ken-burns {
+  animation: smt-ken-burns 6s linear forwards;
+  will-change: transform;
+}
+
+.smt-slide-gleam {
+  animation: smt-slide-gleam 900ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.smt-segment-fill {
+  transform-origin: left center;
+  animation: smt-segment-fill 6s linear forwards;
+  will-change: transform;
+}
+
+.smt-dot-breathe {
+  animation: smt-dot-breathe 3.2s ease-in-out infinite;
+}
+
+.smt-paused {
+  animation-play-state: paused !important;
+}
+
+/* Fast, restrained scroll-triggered reveal */
+.smt-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.smt-reveal[data-visible="true"] {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Respect user reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .smt-slogan-gradient,
+  .smt-hero-enter-1,
+  .smt-hero-enter-2,
+  .smt-hero-enter-3,
+  .smt-hero-enter-4,
+  .smt-line-draw,
+  .smt-hero-beam-a,
+  .smt-hero-beam-b,
+  .smt-ambient-breathe,
+  .smt-slide-in,
+  .smt-ken-burns,
+  .smt-slide-gleam,
+  .smt-segment-fill,
+  .smt-dot-breathe {
+    animation: none !important;
+  }
+
+  .smt-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
 }
